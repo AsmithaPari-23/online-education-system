@@ -1,4 +1,4 @@
-# deepface
+# Deepface
 
 <div align="center">
 
